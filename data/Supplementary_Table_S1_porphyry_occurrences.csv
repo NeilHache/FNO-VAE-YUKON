@@ -1,0 +1,112 @@
+minfile_id,name,region,family,minfile_deposit_type,latitude_dd,longitude_dd,nearest_intrusion_suite,nearest_intrusion_period,nearest_intrusion_distance_km,roles_in_tests
+17133,Cal,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,64.075,-140.48,Prospector Mountain,Cretaceous,9.355,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14245,Carmacks Copper,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.345,-136.70111,Minto,Triassic,0.025,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16730,Carmacks Copper 2000s,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.336,-136.692,Minto,Triassic,0.015,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16726,Carmacks Copper Zone 10,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.303,-136.696,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16727,Carmacks Copper Zone 11,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.324,-136.736,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16728,Carmacks Copper Zone 12,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.328,-136.677,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16729,Carmacks Copper Zone 13,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.334,-136.685,Minto,Triassic,0.013,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16731,Carmacks Copper Zone 14,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.334,-136.672,Minto,Triassic,0.03,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16715,Carmacks Copper Zone 2,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.371,-136.725,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16716,Carmacks Copper Zone 3,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.36017,-136.75193,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16717,Carmacks Copper Zone 4,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.342,-136.695,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16718,Carmacks Copper Zone 5,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.345,-136.711,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16719,Carmacks Copper Zone 6,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.342,-136.711,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16723,Carmacks Copper Zone 7,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.342,-136.699,Minto,Triassic,0.022,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16724,Carmacks Copper Zone 8,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.338,-136.704,Minto,Triassic,0.022,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16725,Carmacks Copper Zone 9,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.356,-136.666,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+15026,Cobble,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,63.78944,-136.56861,McQuesten,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+17386,Inferno,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.625,-137.247,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16943,Minto East,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.616,-137.242,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14254,Minto Main,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.618,-137.25,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14255,Minto North,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.626,-137.256,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16945,Minto South,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.614,-137.243,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+13624,Oobird,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.35861,-135.91889,McGregor,Jurassic,0.734,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16947,Ridgetop,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.605,-137.241,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+17385,Ridgetop West,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.605,-137.255,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16958,Stu - Zone B,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.394,-136.818,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16959,Stu - Zone C,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.422,-136.811,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+16960,Stu - Zone D,North,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,62.449,-136.803,Minto,Triassic,1.673,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14354,Alotta,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.35694,-138.57083,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14262,Amadeus,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.64333,-137.94917,Casino,Cretaceous,1.431,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14425,Amoco,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.68639,-139.16861,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14392,Bid,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.75611,-139.72389,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+17038,Blue Sky,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33308,-137.2537,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14388,Boreal,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.72583,-139.27889,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+17132,Boucher,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,64.003,-140.486,Prospector Mountain,Cretaceous,9.07,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target
+14471,Butler,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,63.904,-140.533,Prospector Mountain,Cretaceous,0.522,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+16957,Cabin,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.29047,-137.1544,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14431,Canadian Creek,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.73694,-138.90806,Whitehorse,Cretaceous,0.037,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+15019,Casino,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.73778,-138.82806,Casino,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14367,Cockfield,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.64778,-138.48944,Prospector Mountain,Cretaceous,0.375,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14283,Granger,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.29659,-137.1818,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14424,Indiana,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.64194,-139.22,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+16977,Keirsten,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33596,-137.308,Casino,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+16978,Keirsten South,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33258,-137.3061,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14271,Klazan,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.38056,-137.4925,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14461,Ladue,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,63.46694,-140.865,Whitehorse,Cretaceous,12.636,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target
+17149,Moly Zone,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.536,-137.917,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14335,Nucleus,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33713,-137.3296,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14423,Pattison,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.52583,-138.61417,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14275,Revenue,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33264,-137.2641,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+17039,Revenue West,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.33409,-137.285,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14349,Stoddart,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.29893,-137.1821,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14264,Tad/Toro,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.56278,-137.94194,Casino,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14393,Vina,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.83944,-139.83861,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14384,Zappa,North,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.73694,-138.96917,Whitehorse,Cretaceous,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target | Test B fingerprint; Test B reverse target | 2 km variants
+14244,Bcice,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.27556,-136.58194,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14270,Cash,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.42764,-137.6194,Minto,Triassic,0.288,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14305,Comanche,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.61306,-137.3125,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14312,Kerr,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.86972,-137.92306,Minto,Triassic,2.519,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14353,Klot,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.32444,-138.84083,Ruby Range,Paleogene,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14551,Mcmichael,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,63.10917,-138.34306,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14278,Newkirk,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.29944,-137.31528,Long Lake,Jurassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14256,Pal,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.61,-137.20389,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14259,Pelly,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.80778,-137.29389,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14419,Scroggie,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.93861,-138.52111,Pyroxene Mountain,Triassic,1.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+15017,Stu - Zone A,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.41641,-136.85129,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14336,Toot,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.29917,-136.48389,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14307,Tuf,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.77389,-137.945,Minto,Triassic,1.303,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+15113,Ws,North,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.32611,-136.65667,Minto,Triassic,0.0,Test A fingerprint; mixed-control fingerprint; Test A reverse target
+14182,Ah,South,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,61.70619,-136.11814,Long Lake,Jurassic,7.662,Test A target; Test A reverse fingerprint
+17287,Andrew Zone,South,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,61.289,-134.798,Bryde,Jurassic,0.0,Test A target; Test A reverse fingerprint
+13009,Hig,South,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,61.00806,-134.73917,Teslin,Cretaceous,0.0,Test A target; Test A reverse fingerprint
+16777,Spock,South,Alkalic Cu-Au,Porphyry Alkalic Cu-Au,61.72792,-136.13979,Long Lake,Jurassic,5.911,Test A target; Test A reverse fingerprint
+12825,Alligator,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.32806,-135.33056,Whitehorse,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+14019,Cave,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.28944,-137.42028,Nutzotin,Cretaceous,2.078,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint
+14120,Cork,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.37444,-139.43583,Nutzotin,Cretaceous,0.578,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+14298,Cyprus,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.09597,-137.17392,Prospector Mountain,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+16811,Cyprus South,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.08851,-137.15915,Prospector Mountain,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12843,Dugdale,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.58639,-134.88472,Whitehorse,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+16669,Hopper Porphyry Zone,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.29645,-136.91057,Surprise Lake,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+16826,Kelly,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.10149,-137.22178,Whitehorse,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+16827,Kelly South,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.09385,-137.22437,Surprise Lake,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12842,Kookatsoon,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.54528,-134.97,Whitehorse,Cretaceous,0.512,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+14301,Maloney,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.00609,-137.88455,Whitehorse,Cretaceous,1.583,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+13121,Murphy,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.00278,-133.5725,Cassiar,Cretaceous,0.878,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+16812,Old Timer,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.08993,-137.19751,Prospector Mountain,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12808,Raca,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.18528,-135.39083,Whitehorse,Cretaceous,0.395,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12735,Red Mountain,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.98917,-133.74944,Surprise Lake,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+14199,Sato,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.47583,-136.7275,Surprise Lake,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12686,Thrall,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.53972,-131.33667,Cassiar,Cretaceous,2.357,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint
+16815,Transition,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,62.08453,-137.17302,Whitehorse,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12974,Ward,South,Cretaceous calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.10111,-135.40861,Whitehorse,Cretaceous,0.0,Test A target; Test A reverse fingerprint | Test B target; mixed-control target; Test B reverse fingerprint | 2 km variants
+12795,Carcross,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.135,-134.72722,Ruby Range,Paleogene,0.0,Test A target; Test A reverse fingerprint
+14009,Dalton,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.09083,-137.11028,Mt. Beaton,Triassic,0.0,Test A target; Test A reverse fingerprint
+14031,Devilhole,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.27139,-136.36722,Ruby Range,Paleogene,0.0,Test A target; Test A reverse fingerprint
+12884,Inco,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.36,-135.07889,Stikine,Triassic,0.0,Test A target; Test A reverse fingerprint
+14219,Ittlemit,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.21667,-137.08028,Ruby Range,Paleogene,0.479,Test A target; Test A reverse fingerprint
+12987,Mars (TUV),South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.29028,-134.8225,Bryde,Jurassic,0.161,Test A target; Test A reverse fingerprint
+12670,Mcpres,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.254222,-131.576423,Sulphur Creek,Permian,0.398,Test A target; Test A reverse fingerprint
+14146,Meloy,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.48806,-138.17028,Ruby Range,Paleogene,0.0,Test A target; Test A reverse fingerprint
+14181,Nippon,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.85306,-136.18306,Long Lake,Jurassic,0.0,Test A target; Test A reverse fingerprint
+15052,Rhyolite,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.8475,-138.5075,Ruby Range,Paleogene,1.552,Test A target; Test A reverse fingerprint
+16776,Ribbon,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.77259,-136.79842,Long Lake,Jurassic,0.0,Test A target; Test A reverse fingerprint
+14147,Rockslide,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.45778,-138.13556,Ruby Range,Paleogene,0.0,Test A target; Test A reverse fingerprint
+12964,Silver Queen,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.22611,-135.04889,Stikine,Triassic,0.31,Test A target; Test A reverse fingerprint
+14185,Snipe,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.63083,-136.31833,Long Lake,Jurassic,1.743,Test A target; Test A reverse fingerprint
+14050,Souther,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.5325,-137.96361,St. Elias,Jurassic,11.196,Test A target; Test A reverse fingerprint
+12888,Suits,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.80889,-135.47972,Stikine,Triassic,0.0,Test A target; Test A reverse fingerprint
+14216,Tahte,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.76304,-136.77988,Long Lake,Jurassic,0.0,Test A target; Test A reverse fingerprint
+14145,Talbot,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,61.52556,-138.54778,Ruby Range,Paleogene,0.0,Test A target; Test A reverse fingerprint
+14052,Tatshenshini,South,Other calc-alkalic Cu-Mo-Au,Porphyry Cu-Mo-Au,60.09611,-137.15306,Mt. Beaton,Triassic,0.0,Test A target; Test A reverse fingerprint

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "FNO-VAE-YUKON: Fourier neural operator variational autoencoders for unsupervised porphyry prospectivity mapping"
+authors:
+  - family-names: Berrospi
+    given-names: Neil
+    orcid: "https://orcid.org/0009-0002-9080-8582"
+    affiliation: "Universidad Nacional de Ingeniería"
+  - family-names: Koeshidayatullah
+    given-names: Ardiansyah
+    orcid: "https://orcid.org/0000-0001-7558-8783"
+    affiliation: "King Fahd University of Petroleum and Minerals"
+repository-code: "https://github.com/NeilHache/FNO-VAE-YUKON"
+license: MIT
